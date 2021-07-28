@@ -1,9 +1,18 @@
-# What is LITOS
-The **L**ed **I**lluminations **T**ool for **O**ptogenetic **S**timulation (**LITOS**) can be used for the stimulation of cells containing an optogenetic system. A commercially available 32x64 RGB LED matrix is used to illuminate cells placed in various microplate formats (6 well up to 96 wells), petri dishes or T75 flasks. The control unit for the LED matrix is a custom-built printed circuit board (PCB) containing a screen which shows relevant information during the illumination process. 
+# LITOS - **L**ed **I**llumination **T**ool for **O**ptogenetic **S**timulation
 
-During LITOS development, we focused heavily on user-friendliness. LITOS can be ordered pre-built, thus no complicated assembly process is required. Individual stimulation patterns can be first created in a spreadsheet application, like Microsoft Excel, then they will be loaded to LITOS over an easy-to-use interface, accessible as a website hosted on the device itself. Thus, no knowledge of a programming language is needed, and the device can even be operated by nontechnical orientated users. 
+Welcome to LITOS' wiki page. Here you find all needed information to buy and flash your own LITOS device, as well as to create stimulation patterns for your experiments. 
+
+To learn more about LITOS, please read our publication that is available here. You can also download LITOS user manual as a [PDF](https://github.com/CatTurbo/LITOS/blob/master/LITOS_User_manual.pdf). 
 
 ![LITOS](https://github.com/CatTurbo/LITOS/blob/master/images/litos_running.jpg)
 
-You can find our publication here:
+<br>
 
+
+## Content
+1. [How to get one?](https://github.com/CatTurbo/LITOS/wiki/1.-How-to-get-one)
+2. [Setting up LITOS' hardware](https://github.com/CatTurbo/LITOS/wiki/2.-Setting-up-LITOS)
+3. [Establish a connection to LITOS](https://github.com/CatTurbo/LITOS/wiki/3.Connection-to-LITOS)
+4. [Setting up your own stimulation patterns](https://github.com/CatTurbo/LITOS/wiki/4.Stimulation-patterns)
+5. [Settings / Tools](https://github.com/CatTurbo/LITOS/wiki/5.Additional-tools)
+6. [LITOS Development](https://github.com/CatTurbo/LITOS/wiki/6.LITOS-development)
