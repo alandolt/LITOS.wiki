@@ -4,7 +4,7 @@ Welcome to LITOS' wiki page. Here you find all needed information to buy and fla
 
 To learn more about LITOS, please read our publication that is available here. You can also download LITOS user manual as a [PDF](https://github.com/AlexLandolt/LITOS/blob/master/LITOS_User_manual.pdf). 
 
-![LITOS](/images/litos_running.jpg)
+![LITOS](images/litos_running.jpg)
 *LITOS, an easy-to-use system for optogenetic stimulation*
 ## Content
 1. [How to get one?](https://github.com/Alexlandolt/LITOS/wiki/1.-How-to-get-one)
