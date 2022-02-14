@@ -2,13 +2,13 @@
 
 Welcome to LITOS' wiki page. Here you find all needed information to buy and flash your own LITOS device, as well as to create stimulation patterns for your experiments. 
 
-To learn more about LITOS, please read our publication that is available here. You can also download LITOS user manual as a [PDF](https://github.com/AlexLandolt/LITOS/blob/master/LITOS_User_manual.pdf). 
+To learn more about LITOS, please read our publication that is available here. You can also download LITOS user manual as a [PDF](https://github.com/alandolt/LITOS/blob/master/LITOS_User_manual.pdf). 
 
 ![LITOS](images/litos_running.jpg)
 *LITOS, an easy-to-use system for optogenetic stimulation*
 ## Content
-1. [How to get one?](https://github.com/Alexlandolt/LITOS/wiki/1.-How-to-get-one)
-2. [Setting up LITOS](https://github.com/Alexlandolt/LITOS/wiki/2.-Setting-up-LITOS)
-3. [Establish a connection to LITOS](https://github.com/Alexlandolt/LITOS/wiki/3.Connection-to-LITOS)
-4. [Setting up your own stimulation patterns](https://github.com/Alexlandolt/LITOS/wiki/4.Stimulation-patterns)
-5. [Settings / Tools](https://github.com/Alexlandolt/LITOS/wiki/5.-Settings,-Tools)
+1. [How to get one?](https://github.com/alandolt/LITOS/wiki/1.-How-to-get-one)
+2. [Setting up LITOS](https://github.com/alandolt/LITOS/wiki/2.-Setting-up-LITOS)
+3. [Establish a connection to LITOS](https://github.com/alandolt/LITOS/wiki/3.Connection-to-LITOS)
+4. [Setting up your own stimulation patterns](https://github.com/alandolt/LITOS/wiki/4.Stimulation-patterns)
+5. [Settings / Tools](https://github.com/alandolt/LITOS/wiki/5.-Settings,-Tools)
