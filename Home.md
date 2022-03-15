@@ -10,8 +10,8 @@ Learn more about LITOS by reading our [pre-print](https://www.biorxiv.org/conten
 ## Content of this wiki
 This wiki will follow you through the whole process of optaining a LITOS, setting-it up, to starting your own optogenetic experiments.  
 
-[[1.-How-to-get-one]]
-[[2.-Setting-up-LITOS'-hardware]]
-[[3.-Setting-up-LITOS'-software]]
-[[4.-Running-an-experiment]]
+[[1.-How-to-get-one]]<br>
+[[2.-Setting-up-LITOS'-hardware]]<br>
+[[3.-Setting-up-LITOS'-software]]<br>
+[[4.-Running-an-experiment]]<br>
 [[5.-Settings]]
