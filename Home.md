@@ -4,8 +4,7 @@ Welcome to LITOS' wiki page. Here you find all the needed information to buy and
 
 Learn more about LITOS by reading our [pre-print](https://www.biorxiv.org/content/10.1101/2022.03.02.482623v1).
 
-![LITOS](images/litos_running.jpg)
-*LITOS, an easy-to-use system for optogenetic stimulation*
+[![LITOS, an easy-to-use system for optogenetic stimulation - first steps tutorial video](images/litos_video.webp)](https://youtu.be/o76gi3OUZvs "LITOS, an easy-to-use system for optogenetic stimulation - first steps tutorial video")
 
 ## Content of this wiki
 This wiki will follow you through the whole process of obtaining a LITOS, setting-it up, and starting your own optogenetic experiments.  
