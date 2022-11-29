@@ -2,7 +2,7 @@
 
 Welcome to LITOS' wiki page. Here you find all the needed information to buy and flash your own LITOS device, as well as to create stimulation patterns for your experiments. 
 
-Learn more about LITOS by reading our [pre-print](https://www.biorxiv.org/content/10.1101/2022.03.02.482623v1).
+Learn more about LITOS by reading our [paper, published in scientific reports in August 2022](https://www.nature.com/articles/s41598-022-17312-x).
 
 [![LITOS, an easy-to-use system for optogenetic stimulation - first steps tutorial video](images/litos_video.webp)](https://youtu.be/o76gi3OUZvs "LITOS, an easy-to-use system for optogenetic stimulation - first steps tutorial video")
 
